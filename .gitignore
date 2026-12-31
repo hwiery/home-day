@@ -1,0 +1,12 @@
+data/
+raw/
+shots/
+node_modules/
+model/parity.json
+plan.md
+writeup.md
+video/
+look.mjs
+notebook/run.ipynb
+__pycache__/
+.DS_Store

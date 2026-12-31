@@ -1,0 +1,47 @@
+{
+ "5-9": {
+  "rescuers": 307,
+  "30% faked": {
+   "auc": 0.748,
+   "caught_at_2pct_false_alarm": 0.075
+  },
+  "60% faked": {
+   "auc": 0.9,
+   "caught_at_2pct_false_alarm": 0.261
+  },
+  "90% faked": {
+   "auc": 0.972,
+   "caught_at_2pct_false_alarm": 0.596
+  }
+ },
+ "10-19": {
+  "rescuers": 115,
+  "30% faked": {
+   "auc": 0.797,
+   "caught_at_2pct_false_alarm": 0.174
+  },
+  "60% faked": {
+   "auc": 0.958,
+   "caught_at_2pct_false_alarm": 0.652
+  },
+  "90% faked": {
+   "auc": 1.0,
+   "caught_at_2pct_false_alarm": 1.0
+  }
+ },
+ "20-500": {
+  "rescuers": 85,
+  "30% faked": {
+   "auc": 0.909,
+   "caught_at_2pct_false_alarm": 0.188
+  },
+  "60% faked": {
+   "auc": 0.989,
+   "caught_at_2pct_false_alarm": 0.824
+  },
+  "90% faked": {
+   "auc": 1.0,
+   "caught_at_2pct_false_alarm": 1.0
+  }
+ }
+}

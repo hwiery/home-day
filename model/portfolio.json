@@ -1,0 +1,135 @@
+{
+ "sd": 1.0999999999999999,
+ "sds": [
+  1.0999999999999999,
+  1.0999999999999999,
+  1.1999999999999997,
+  1.0999999999999999,
+  1.0999999999999999
+ ],
+ "cover": {
+  "one shelter (20+ listings)": [
+   {
+    "target": "home30",
+    "sets": 85,
+    "pets": 52,
+    "bias": -0.018,
+    "mape": 0.215,
+    "cover90_indep": 0.588,
+    "cover90_rescuer": 0.965,
+    "width_indep": 0.257,
+    "width_rescuer": 0.757
+   },
+   {
+    "target": "home90",
+    "sets": 85,
+    "pets": 52,
+    "bias": -0.0822,
+    "mape": 0.18,
+    "cover90_indep": 0.424,
+    "cover90_rescuer": 0.894,
+    "width_indep": 0.218,
+    "width_rescuer": 0.623
+   }
+  ],
+  "sponsor pool ~50": [
+   {
+    "target": "home30",
+    "sets": 300,
+    "pets": 62,
+    "bias": -0.0097,
+    "mape": 0.147,
+    "cover90_indep": 0.803,
+    "cover90_rescuer": 0.96,
+    "width_indep": 0.204,
+    "width_rescuer": 0.349
+   },
+   {
+    "target": "home90",
+    "sets": 300,
+    "pets": 62,
+    "bias": -0.0125,
+    "mape": 0.107,
+    "cover90_indep": 0.747,
+    "cover90_rescuer": 0.933,
+    "width_indep": 0.18,
+    "width_rescuer": 0.301
+   }
+  ],
+  "sponsor pool ~200": [
+   {
+    "target": "home30",
+    "sets": 300,
+    "pets": 215,
+    "bias": 0.0036,
+    "mape": 0.085,
+    "cover90_indep": 0.683,
+    "cover90_rescuer": 0.95,
+    "width_indep": 0.106,
+    "width_rescuer": 0.232
+   },
+   {
+    "target": "home90",
+    "sets": 300,
+    "pets": 215,
+    "bias": 0.0087,
+    "mape": 0.073,
+    "cover90_indep": 0.58,
+    "cover90_rescuer": 0.853,
+    "width_indep": 0.093,
+    "width_rescuer": 0.193
+   }
+  ],
+  "sponsor pool ~1000": [
+   {
+    "target": "home30",
+    "sets": 300,
+    "pets": 1020,
+    "bias": 0.0014,
+    "mape": 0.043,
+    "cover90_indep": 0.643,
+    "cover90_rescuer": 0.97,
+    "width_indep": 0.048,
+    "width_rescuer": 0.136
+   },
+   {
+    "target": "home90",
+    "sets": 300,
+    "pets": 1020,
+    "bias": -0.0036,
+    "mape": 0.036,
+    "cover90_indep": 0.507,
+    "cover90_rescuer": 0.893,
+    "width_indep": 0.042,
+    "width_rescuer": 0.11
+   }
+  ]
+ },
+ "learn": [
+  [
+   0,
+   1.3176,
+   1.3176
+  ],
+  [
+   3,
+   1.3142,
+   1.2738
+  ],
+  [
+   5,
+   1.3249,
+   1.2971
+  ],
+  [
+   10,
+   1.3223,
+   1.2715
+  ],
+  [
+   20,
+   1.3149,
+   1.2428
+  ]
+ ]
+}

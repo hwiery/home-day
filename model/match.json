@@ -1,0 +1,242 @@
+[
+ {
+  "budget": 20,
+  "cap": null,
+  "rule": "reserve",
+  "pets": 20.0,
+  "paid": 8.0,
+  "used": 0.398,
+  "broken": 0.0,
+  "short": 0.0
+ },
+ {
+  "budget": 20,
+  "cap": null,
+  "rule": "average",
+  "pets": 42.6,
+  "paid": 19.9,
+  "used": 0.893,
+  "broken": 0.427,
+  "short": 2.07
+ },
+ {
+  "budget": 20,
+  "cap": null,
+  "rule": "indep",
+  "pets": 35.5,
+  "paid": 15.9,
+  "used": 0.77,
+  "broken": 0.16,
+  "short": 0.54
+ },
+ {
+  "budget": 20,
+  "cap": null,
+  "rule": "rescuer",
+  "pets": 33.3,
+  "paid": 14.8,
+  "used": 0.731,
+  "broken": 0.087,
+  "short": 0.19
+ },
+ {
+  "budget": 50,
+  "cap": null,
+  "rule": "reserve",
+  "pets": 50.0,
+  "paid": 19.4,
+  "used": 0.388,
+  "broken": 0.0,
+  "short": 0.0
+ },
+ {
+  "budget": 50,
+  "cap": null,
+  "rule": "average",
+  "pets": 106.9,
+  "paid": 49.4,
+  "used": 0.924,
+  "broken": 0.457,
+  "short": 3.19
+ },
+ {
+  "budget": 50,
+  "cap": null,
+  "rule": "indep",
+  "pets": 95.0,
+  "paid": 42.4,
+  "used": 0.835,
+  "broken": 0.153,
+  "short": 0.67
+ },
+ {
+  "budget": 50,
+  "cap": null,
+  "rule": "rescuer",
+  "pets": 89.1,
+  "paid": 39.5,
+  "used": 0.785,
+  "broken": 0.073,
+  "short": 0.23
+ },
+ {
+  "budget": 100,
+  "cap": null,
+  "rule": "reserve",
+  "pets": 100.0,
+  "paid": 39.5,
+  "used": 0.395,
+  "broken": 0.0,
+  "short": 0.0
+ },
+ {
+  "budget": 100,
+  "cap": null,
+  "rule": "average",
+  "pets": 213.2,
+  "paid": 100.5,
+  "used": 0.956,
+  "broken": 0.487,
+  "short": 4.84
+ },
+ {
+  "budget": 100,
+  "cap": null,
+  "rule": "indep",
+  "pets": 195.9,
+  "paid": 89.9,
+  "used": 0.887,
+  "broken": 0.16,
+  "short": 1.22
+ },
+ {
+  "budget": 100,
+  "cap": null,
+  "rule": "rescuer",
+  "pets": 186.3,
+  "paid": 84.6,
+  "used": 0.842,
+  "broken": 0.08,
+  "short": 0.37
+ },
+ {
+  "budget": 20,
+  "cap": 3,
+  "rule": "reserve",
+  "pets": 20.0,
+  "paid": 7.4,
+  "used": 0.368,
+  "broken": 0.0,
+  "short": 0.0
+ },
+ {
+  "budget": 20,
+  "cap": 3,
+  "rule": "average",
+  "pets": 45.9,
+  "paid": 19.9,
+  "used": 0.927,
+  "broken": 0.403,
+  "short": 1.31
+ },
+ {
+  "budget": 20,
+  "cap": 3,
+  "rule": "indep",
+  "pets": 38.0,
+  "paid": 15.8,
+  "used": 0.78,
+  "broken": 0.073,
+  "short": 0.16
+ },
+ {
+  "budget": 20,
+  "cap": 3,
+  "rule": "rescuer",
+  "pets": 37.6,
+  "paid": 15.5,
+  "used": 0.77,
+  "broken": 0.077,
+  "short": 0.15
+ },
+ {
+  "budget": 50,
+  "cap": 5,
+  "rule": "reserve",
+  "pets": 50.0,
+  "paid": 18.0,
+  "used": 0.36,
+  "broken": 0.0,
+  "short": 0.0
+ },
+ {
+  "budget": 50,
+  "cap": 5,
+  "rule": "average",
+  "pets": 115.5,
+  "paid": 50.2,
+  "used": 0.953,
+  "broken": 0.48,
+  "short": 2.53
+ },
+ {
+  "budget": 50,
+  "cap": 5,
+  "rule": "indep",
+  "pets": 102.3,
+  "paid": 43.5,
+  "used": 0.862,
+  "broken": 0.107,
+  "short": 0.38
+ },
+ {
+  "budget": 50,
+  "cap": 5,
+  "rule": "rescuer",
+  "pets": 100.7,
+  "paid": 42.6,
+  "used": 0.848,
+  "broken": 0.067,
+  "short": 0.24
+ },
+ {
+  "budget": 100,
+  "cap": 5,
+  "rule": "reserve",
+  "pets": 100.0,
+  "paid": 36.1,
+  "used": 0.361,
+  "broken": 0.0,
+  "short": 0.0
+ },
+ {
+  "budget": 100,
+  "cap": 5,
+  "rule": "average",
+  "pets": 230.1,
+  "paid": 100.2,
+  "used": 0.967,
+  "broken": 0.47,
+  "short": 3.53
+ },
+ {
+  "budget": 100,
+  "cap": 5,
+  "rule": "indep",
+  "pets": 211.0,
+  "paid": 90.5,
+  "used": 0.901,
+  "broken": 0.093,
+  "short": 0.45
+ },
+ {
+  "budget": 100,
+  "cap": 5,
+  "rule": "rescuer",
+  "pets": 208.9,
+  "paid": 89.5,
+  "used": 0.891,
+  "broken": 0.08,
+  "short": 0.36
+ }
+]

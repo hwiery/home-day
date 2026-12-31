@@ -1,0 +1,1 @@
+{"name":"home-day","private":true,"type":"module","license":"MIT","scripts":{"test":"node --test \"test/*.mjs\"","start":"npx --yes http-server site -p 8931"}}
