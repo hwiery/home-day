@@ -1,0 +1,123 @@
+{
+ "calibration": [
+  [
+   0.341,
+   0.365
+  ],
+  [
+   0.511,
+   0.496
+  ],
+  [
+   0.611,
+   0.597
+  ],
+  [
+   0.684,
+   0.703
+  ],
+  [
+   0.741,
+   0.729
+  ],
+  [
+   0.787,
+   0.784
+  ],
+  [
+   0.826,
+   0.822
+  ],
+  [
+   0.859,
+   0.868
+  ],
+  [
+   0.893,
+   0.894
+  ],
+  [
+   0.94,
+   0.943
+  ]
+ ],
+ "shelters": 85,
+ "cover": {
+  "indep": 0.424,
+  "rescuer": 0.894
+ },
+ "match": [
+  {
+   "rule": "reserve",
+   "pets": 50.0,
+   "used": 0.388,
+   "broken": 0.0
+  },
+  {
+   "rule": "average",
+   "pets": 106.9,
+   "used": 0.924,
+   "broken": 0.457
+  },
+  {
+   "rule": "indep",
+   "pets": 95.0,
+   "used": 0.835,
+   "broken": 0.153
+  },
+  {
+   "rule": "rescuer",
+   "pets": 89.1,
+   "used": 0.785,
+   "broken": 0.073
+  }
+ ],
+ "fraud": {
+  "5-9": {
+   "rescuers": 307,
+   "30% faked": {
+    "auc": 0.748,
+    "caught_at_2pct_false_alarm": 0.075
+   },
+   "60% faked": {
+    "auc": 0.9,
+    "caught_at_2pct_false_alarm": 0.261
+   },
+   "90% faked": {
+    "auc": 0.972,
+    "caught_at_2pct_false_alarm": 0.596
+   }
+  },
+  "10-19": {
+   "rescuers": 115,
+   "30% faked": {
+    "auc": 0.797,
+    "caught_at_2pct_false_alarm": 0.174
+   },
+   "60% faked": {
+    "auc": 0.958,
+    "caught_at_2pct_false_alarm": 0.652
+   },
+   "90% faked": {
+    "auc": 1.0,
+    "caught_at_2pct_false_alarm": 1.0
+   }
+  },
+  "20-500": {
+   "rescuers": 85,
+   "30% faked": {
+    "auc": 0.909,
+    "caught_at_2pct_false_alarm": 0.188
+   },
+   "60% faked": {
+    "auc": 0.989,
+    "caught_at_2pct_false_alarm": 0.824
+   },
+   "90% faked": {
+    "auc": 1.0,
+    "caught_at_2pct_false_alarm": 1.0
+   }
+  }
+ },
+ "homeShare": 72
+}
